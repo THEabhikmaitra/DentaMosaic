@@ -12,10 +12,22 @@ Pre-MVP — Founding pilot in development. This is a maintainable foundation, no
 
 Connect reliable dental knowledge, scientific evidence, verified professionals, and public-health information in one accessible, collaborative knowledge ecosystem.
 
+## Getting Started
+
+First, install dependencies and run the development server:
+
+```bash
+npm install
+npm run dev -- -p 3001
+```
+
+Open [http://localhost:3001](http://localhost:3001) with your browser to see the result.
+
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+
 ## Documentation
 
 See [`/docs`](./docs) for the complete documentation suite:
-
 - [PROJECT_CHARTER.md](./docs/PROJECT_CHARTER.md)
 - [PRODUCT_REQUIREMENTS.md](./docs/PRODUCT_REQUIREMENTS.md)
 - [SYSTEM_ARCHITECTURE.md](./docs/SYSTEM_ARCHITECTURE.md)
